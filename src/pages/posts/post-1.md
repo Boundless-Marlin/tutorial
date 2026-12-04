@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/MarkdownPostLayout.astro
 title: 'New post who dis'
 pubDate: 2026-11-23
 description: 'First post or something idk'
