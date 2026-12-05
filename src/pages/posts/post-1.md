@@ -7,7 +7,7 @@ author: 'CerealPisser'
 image: 
     url: 'https://docs.astro.build/assets/rose.webp'
     alt: 'Fuckin Astro logo, dark background, pink glow'
-tags: ["astro", "blogging", "learning in public"]
+tags: ["astro", "shitting", "eating ass in public"]
 ---
 # First Blog Post
 
