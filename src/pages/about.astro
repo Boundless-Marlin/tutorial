@@ -10,7 +10,7 @@ const identity = {
 };
 const skills = ["lions", "tigers", "bears", "oh my!"];
 const happy = true; 
-const finished = false;
+const finished = true;
 const goal = 3;
 const skillColour = "deeppink";
 const fontWeight = "bold";
@@ -39,7 +39,7 @@ const textCase = "uppercase";
 	<ul>
 		{skills.map((skill) => <li class="skill"> {skill}</li>)}
 	</ul>
-	{happy && <p>I am happy to be learning Astro.</p>}
+	{happy && <p>I am fumming to be learning Astro.</p>}
 	{finished && <p>I fuckin finished ayyy</p>}
 	{goal === 3 ? <p>My goal is to last 3 minutes.</p> : <p>My goal is not to last 3 minutes.</p>}
 </BaseLayout>

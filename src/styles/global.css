@@ -75,3 +75,26 @@ h1 {
         display: none;
     }
 }
+
+html.dark {
+    background-color:midnightblue;
+    color: #fff;
+}
+
+.dark .menu {
+    background-color:#fff;
+    color: #000;
+}
+
+.dark .nav-links a:hover,
+.dark .nav-links a:focus {
+    color: #50094f;
+}
+
+.dark .nav-links a {
+    color: #dad;
+}
+
+.dark a {
+    color: #ff9776;
+}
