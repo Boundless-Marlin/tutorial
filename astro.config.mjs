@@ -1,9 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
+import netlify from "@astrojs/netlify";
+
 // https://astro.build/config
 
 
 export default defineConfig({
-    site: "https://cerealpisser.netlify.app"
+  site: "https://cerealpisser.netlify.app",
+  adapter: netlify()
 });
